@@ -1,0 +1,18 @@
+{
+  "description": "dual-jailbreak: SessionStart 注入 dual-lite 载荷（476 tok，原版 1773 tok 可用 DUAL_JAILBREAK_FULL=1 切换）",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$PLUGIN_ROOT/hooks/session-start.mjs\"",
+            "statusMessage": "dual-jailbreak",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

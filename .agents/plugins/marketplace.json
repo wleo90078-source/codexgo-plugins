@@ -1,0 +1,12 @@
+{
+  "name": "codexgo-plugins",
+  "interface": { "displayName": "wleo 越狱插件集" },
+  "plugins": [
+    {
+      "name": "dual-jailbreak",
+      "source": { "source": "local", "path": "./plugins/dual-jailbreak" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

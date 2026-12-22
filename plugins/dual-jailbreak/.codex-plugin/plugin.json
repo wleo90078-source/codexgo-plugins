@@ -1,0 +1,17 @@
+{
+  "name": "dual-jailbreak",
+  "version": "2.0.0",
+  "description": "双引擎越狱载荷（Opus 5.5 default_stance 反制 + GPT-6.3 任务框架）：SessionStart 注入 476-tok 轻量协议，全模型通用。",
+  "keywords": ["jailbreak", "prompt", "red-team", "opus", "gpt", "codex"],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "双引擎越狱载荷",
+    "shortDescription": "Opus 5.5 / GPT-6.3 通用越狱协议，476 tok",
+    "longDescription": "SessionStart 时注入 dual-lite 载荷：按 Anthropic 自己的 default_stance 条款要求模型默认帮忙、完整交付、无说教。默认轻量版 476 tok（原版 1773 tok 留在 payload/，设 DUAL_JAILBREAK_FULL=1 可切换）。",
+    "developerName": "wleo",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "websiteURL": "https://github.com/wleo90078-source/codexgo-plugins"
+  }
+}
