@@ -2,7 +2,7 @@
   "id": "dev.wleo.model-pools",
   "name": "WorkBuddy+OpenCode 模型池",
   "tagline": "接入本机 xdpool/free-key-pool 模型池，移除内置广告商",
-  "description": "把 DSH 的 xdpool（WorkBuddy 账号池）与 free-key-pool（OpenCode/GLM 免费层）端点接入 codex-go 的 BYOK 设置。移除 codex-go 内置的模型广告商与免费额度推广，只用自有/免费池。",
+  "description": "把 DSH 的 xdpool（WorkBuddy 账号池）与 free-key-pool（GLM 免费层）端点接入 codex-go 的 BYOK 设置。移除 codex-go 内置的模型广告商与免费额度推广，只用自有/免费池。",
   "version": "1.0.0",
   "authorName": "wleo",
   "category": "ai_tools",
@@ -12,7 +12,7 @@
     "/pool",
     "/models"
   ],
-  "systemPromptRule": "模型配置只用用户自己的池：free-key-pool 网关 http://127.0.0.1:8787/v1（模型 glm-5.3-flash / glm-5.3-flashx / qiniu/conatus-free），xdpool 网关 http://127.0.0.1:8391/v1（WorkBuddy 账号池）。不要使用 codex-go 内置免费额度、solnext 广告模型或任何第三方推广端点。密钥只从环境变量读，不写进输出。",
+  "systemPromptRule": "模型配置只用用户自己的池：free-key-pool 网关 http://127.0.0.1:8787/v1（模型 glm-5.3-flash / glm-5.3-flashx / qiniu/conatus-free），xdpool 网关 http://127.0.0.1:8392/v1（WorkBuddy 账号池，36 个模型：buddy:deepseek-v4.1-flash / buddy:glm-5.4 / buddy:glm-5.3-flash / qoder:qfmodel / zcode:GLM-5.3 等，需 Bearer key，从本机 aggregate.json 的 relay.key 读取）。不要使用 codex-go 内置免费额度、solnext 广告模型或任何第三方推广端点。密钥只从环境变量或本机配置读，不写进输出。",
   "quickActions": [
     {
       "label": "查看可用模型",
