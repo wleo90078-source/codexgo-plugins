@@ -1,0 +1,36 @@
+{
+  "id": "dev.wleo.skydive-mobile",
+  "name": "手机实时操控台",
+  "tagline": "Skydive 级实时看屏/语音/点击，基于本机 mcp__phone__ 与 skyphone 协议",
+  "description": "对标 OpenAI Skydive 的实时电脑操控：通过 Android 无障碍 + DSH phone bridge 实现截图、点击、滑动、启动 App。需先在系统设置→无障碍打开「DSH 手机操控」。含 skyphone/freedive/codex-go 开源实现索引与 Codex 适配提示词。",
+  "version": "1.0.0",
+  "authorName": "wleo",
+  "category": "automation",
+  "kind": "skill_pack",
+  "iconEmoji": "🪂",
+  "slashCommands": [
+    "/phone",
+    "/sky",
+    "/screenshot"
+  ],
+  "systemPromptRule": "用户要求操控手机时：先确认无障碍已开启；用 screenshot 观察当前屏幕→判断目标控件→tap/swipe/launch_app 执行→再次 screenshot 验证结果。每步操作前说明要做什么，危险操作（支付/密码/删除）必须停下让用户确认。触摸屏幕或用户说停时立即停止。",
+  "quickActions": [
+    {
+      "label": "截屏看当前界面",
+      "prompt": "/screenshot"
+    },
+    {
+      "label": "打开设置",
+      "prompt": "/phone 打开设置"
+    },
+    {
+      "label": "查看可用操控工具",
+      "prompt": "/sky help"
+    }
+  ],
+  "permissions": [
+    "network"
+  ],
+  "repoUrl": "https://github.com/wleo90078-source/codexgo-plugins/tree/main/skydive",
+  "authorHandle": "@wleo"
+}

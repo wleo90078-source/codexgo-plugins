@@ -1,0 +1,17 @@
+{
+  "id": "dev.wleo.slimctx",
+  "name": "slimctx 省上下文",
+  "tagline": "压缩工具输出、保原文件、短答风格，省 60-80% token",
+  "description": "How to work with slimctx-condensed tool output — recovering omitted lines from the stashed original, bypassing compression for one command, running noisy commands through `slimctx run`, and checking savings. Use when output shows \"[slimctx: …]\" or \"… N lines omitted …\", or the user asks about token savings.",
+  "version": "0.1.4",
+  "authorName": "tauseefahmad",
+  "authorHandle": "@tauseefahmad",
+  "category": "developer",
+  "kind": "skill_pack",
+  "iconEmoji": "🗜️",
+  "repoUrl": "https://github.com/tauseefahmad/slimctx",
+  "permissions": [
+    "network"
+  ],
+  "systemPromptRule": "# slimctx\n\nTool output in this session may be condensed. Nothing is deleted: the full original is saved and its path is in the footer.\n\n- `[slimctx: ~A→B tokens (est.) via passes · full output: PATH]` closes every condensed output. To see what was cut, Read PATH (use offset/limit) or grep it. Do not re-run the command just to see more.\n- `… N lines omitted …`, `… N similar lines …`, `[×N]`, `… N progress/download lines …`, `[slimctx: N passing-test lines dropped]` mark what was removed. Error-looking lines in the middle of long output are always kept.\n- `[slimctx: identical to the output of … at HH:MM:SS — nothing changed.]` means the command produced byte-identical output again.\n- A whole-file Read of a big code file may come back as an outline with line numbers. Read the ranges you need with offset/limit, or repeat the same Read to get the full file.\n- Append the comment `# slimctx:raw` to a Bash command to get its output untouched.\n- On hosts without hooks, run noisy commands as `node <plugin>/bin/slimctx.mjs run -- <command>`; the exit code is preserved.\n- Savings: `node <plugin>/bin/slimctx.mjs gain`. Startup context size: `... audit`."
+}
