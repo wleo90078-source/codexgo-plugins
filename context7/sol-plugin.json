@@ -1,0 +1,19 @@
+{
+  "id": "dev.wleo.context7",
+  "name": "Context7 文档查询",
+  "tagline": "查库的最新文档与代码示例（远程 MCP）",
+  "description": "移植自共生 codex 的 context7 MCP server；通过远程 HTTPS 端点查询开源库文档。",
+  "version": "1.0.0",
+  "authorName": "Upstash",
+  "authorHandle": "@upstash",
+  "category": "mcp",
+  "kind": "mcp",
+  "iconEmoji": "📚",
+  "repoUrl": "https://github.com/wleo90078-source/codexgo-plugins/tree/main/context7",
+  "mcpEndpointUrl": "https://mcp.context7.com/mcp",
+  "permissions": [
+    "network",
+    "mcp_call"
+  ],
+  "systemPromptRule": "需要查询第三方库的当前 API、用法或示例时，用 Context7 检索官方文档并引用版本与链接。"
+}
